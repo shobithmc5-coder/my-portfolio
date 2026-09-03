@@ -1,0 +1,1 @@
+document.getElementById('contact-form').addEventListener('submit',function(event){event.preventDefault();var button=this.querySelector('button');button.innerHTML='✓ &nbsp;Message noted';document.getElementById('form-note').hidden=false;});

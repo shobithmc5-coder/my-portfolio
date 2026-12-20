@@ -18,6 +18,7 @@
   </head>
   <body>
     <div class="ambient-canvas">
+      <canvas id="matrix-canvas" class="matrix-canvas" aria-hidden="true"></canvas>
       <header class="header wrap">
         <nav class="glass-panel">
           <a class="brand" href="#top"><span class="monogram">SM</span><span>Shobith <span class="accent">MC</span></span></a>
@@ -29,7 +30,24 @@
       </header>
       <main id="top" class="wrap">
         <section class="hero">
-          <div class="hero-copy reveal"><div class="eyebrow"><span>✦</span>Computer Science Engineering</div><h1>Hi, I'm <span class="accent">Shobith</span> MC.</h1><p>B.Tech CSE student at NIAT S-VYASA building precise, glass-calm interfaces and robust systems from the web down to the terminal.</p><div class="actions"><a class="button" href="#projects">View projects <span aria-hidden="true">↗</span></a><a class="button outline" href="#contact">Contact me</a></div><div class="quick-stats"><div>NIAT S-VYASA<span>B.Tech CSE</span></div><div>6<span>Core skills</span></div><div>3<span>Student projects</span></div></div></div>
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span>✦</span>Computer Science Engineering</div>
+            <div class="neon-profile" aria-label="Shobith MC animated profile identity">
+              <div class="neon-photo-shell">
+                <canvas id="neon-photo" width="540" height="540" aria-label="Animated neon-green portrait of Shobith MC"></canvas>
+                <div class="neon-photo-scan" aria-hidden="true"></div>
+              </div>
+              <div class="neon-copy">
+                <span class="neon-label">IDENTITY // ONLINE</span>
+                <h1 class="neon-name" aria-label="SHOBITH MC">SHOBITH MC</h1>
+                <p class="neon-role">ASPIRING SOFTWARE DEVELOPER</p>
+                <div class="neon-data-line" aria-hidden="true"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <p>B.Tech CSE student at NIAT S-VYASA building precise, glass-calm interfaces and robust systems from the web down to the terminal.</p>
+            <div class="actions"><a class="button" href="#projects">View projects <span aria-hidden="true">↗</span></a><a class="button outline" href="#contact">Contact me</a></div>
+            <div class="quick-stats"><div>NIAT S-VYASA<span>B.Tech CSE</span></div><div>6<span>Core skills</span></div><div>3<span>Student projects</span></div></div>
+          </div>
           <div class="bento-cluster reveal" style="animation-delay:.12s"><div class="glass-panel glass-hover bento"><div class="label">Currently focused on</div><div class="big">Full-stack<br />building</div><div class="small-line"><strong>⌘</strong>Interfaces, APIs, and the details between</div></div><div class="glass-panel glass-hover bento"><div class="label">Learning</div><div class="big" style="font-size:22px;color:var(--text);margin-bottom:4px">Python</div><div class="small-line">data + automation</div></div><div class="glass-panel glass-hover bento"><div class="label">Built so far</div><div class="big" style="font-size:22px;margin-bottom:4px">12+</div><div class="small-line">experiments & builds</div></div></div>
         </section>
         <section id="about" class="section border-top"><div class="about-grid"><div class="glass-panel glass-hover content-panel"><div class="eyebrow">About</div><h2>Engineering with intent.</h2><p>I work at the seam of clean front-ends and dependable back-ends — pairing careful HTML structure with JavaScript logic and Python tooling. I value work that is calm on the surface and precise underneath.</p><dl><div><dt>Focus</dt><dd>Full-stack</dd></div><div><dt>Campus</dt><dd>S-VYASA</dd></div><div><dt>Status</dt><dd class="accent">Open</dd></div></dl></div><div id="education" class="glass-panel glass-hover content-panel"><div class="eyebrow">Education</div><div class="education-meta"><h2>B.Tech, CSE</h2><span>In progress</span></div><p>NIAT S-VYASA</p><div class="timeline-note">Coursework across data structures, algorithms, databases, and web systems — with hands-on labs shaping the projects below.</div></div></div></section>

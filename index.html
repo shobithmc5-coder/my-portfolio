@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="styles.css?v=af1e665" />
+    <link rel="stylesheet" href="styles.css?v=blue-led" />
   </head>
   <body>
     <div class="ambient-canvas">
@@ -32,19 +32,13 @@
         <section class="hero">
           <div class="hero-copy reveal">
             <div class="eyebrow"><span>✦</span>Computer Science Engineering</div>
-            <div class="neon-profile" aria-label="Shobith MC animated profile identity">
-              <div class="neon-photo-shell">
-                <canvas id="neon-photo" width="540" height="540" aria-label="Animated neon-green portrait of Shobith MC"></canvas>
-                <div class="neon-photo-scan" aria-hidden="true"></div>
-              </div>
-              <div class="neon-copy">
-                <span class="neon-label">IDENTITY // ONLINE</span>
-                <h1 class="neon-name" aria-label="SHOBITH MC">SHOBITH MC</h1>
-                <p class="neon-role">ASPIRING SOFTWARE DEVELOPER</p>
-                <div class="neon-data-line" aria-hidden="true"><span></span><span></span><span></span></div>
-              </div>
-            </div>
-            <p>B.Tech CSE student at NIAT S-VYASA building precise, glass-calm interfaces and robust systems from the web down to the terminal.</p>
+            <h1 class="identity">
+              <picture>
+                <source media="(max-width: 560px)" srcset="assets/identity-mobile.svg">
+                <img src="assets/identity.svg" alt="Shobith MC — Identity online. Aspiring software developer. CSE student // AI &amp; Full Stack">
+              </picture>
+            </h1>
+                        <p>B.Tech CSE student at NIAT S-VYASA building precise, glass-calm interfaces and robust systems from the web down to the terminal.</p>
             <div class="actions"><a class="button" href="#projects">View projects <span aria-hidden="true">↗</span></a><a class="button outline" href="#contact">Contact me</a></div>
             <div class="quick-stats"><div>NIAT S-VYASA<span>B.Tech CSE</span></div><div>6<span>Core skills</span></div><div>3<span>Student projects</span></div></div>
           </div>
@@ -54,10 +48,10 @@
         <section id="skills" class="section"><div class="section-heading"><div><div class="eyebrow">Stack</div><h2>A tight, honest toolset.</h2></div><span>Core toolkit / 06</span></div><div class="skills-grid"><div class="glass-panel glass-hover skill"><div class="skill-head"><span class="skill-name">HTML</span><span class="number">01</span></div><p>Semantic markup</p></div><div class="glass-panel glass-hover skill"><div class="skill-head"><span class="skill-name">CSS</span><span class="number">02</span></div><p>Layout & motion</p></div><div class="glass-panel glass-hover skill"><div class="skill-head"><span class="skill-name">JavaScript</span><span class="number">03</span></div><p>Interactive front-ends</p></div><div class="glass-panel glass-hover skill"><div class="skill-head"><span class="skill-name">Python</span><span class="number">04</span></div><p>Automation & data</p></div><div class="glass-panel glass-hover skill"><div class="skill-head"><span class="skill-name">Git</span><span class="number">05</span></div><p>History & branching</p></div><div class="glass-panel glass-hover skill"><div class="skill-head"><span class="skill-name">GitHub</span><span class="number">06</span></div><p>Collaboration</p></div></div></section>
         <section id="projects" class="section border-top"><div class="section-heading"><div><div class="eyebrow">Projects</div><h2>Three things I actually built.</h2></div><a class="accent" href="#contact">Work with me ↗</a></div><div class="projects-grid"><article class="glass-panel glass-hover project"><div class="project-image"><img src="assets/pulseboard-preview.jpg" alt="Pulseboard analytics dashboard interface preview" loading="lazy" /><span class="project-tag">WEB EXPERIENCE</span></div><div class="project-body"><h3>Pulseboard</h3><p>A lightweight analytics dashboard that turns raw CSV into live blue-on-dark charts.</p><div class="tags"><span>JavaScript</span><span>CSS</span><span>HTML</span></div><div class="project-links"><a href="#contact">Live demo</a><a href="#contact">Source</a></div></div></article><article class="glass-panel glass-hover project"><div class="project-image"><img src="assets/scripta-preview.jpg" alt="Scripta Python tooling terminal interface preview" loading="lazy" /><span class="project-tag">PYTHON TOOLING</span></div><div class="project-body"><h3>Scripta</h3><p>A Python CLI that automates file triage and renames by metadata, with a clean dry-run mode.</p><div class="tags"><span>Python</span><span>Git</span><span>GitHub</span></div><div class="project-links"><a href="#contact">Live demo</a><a href="#contact">Source</a></div></div></article><article class="glass-panel glass-hover project"><div class="project-image"><img src="assets/lumen-grid-preview.jpg" alt="Lumen Grid responsive design system interface preview" loading="lazy" /><span class="project-tag">DESIGN SYSTEM</span></div><div class="project-body"><h3>Lumen Grid</h3><p>A responsive bento layout engine with token-driven theming and accessible focus states.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span></div><div class="project-links"><a href="#contact">Live demo</a><a href="#contact">Source</a></div></div></article></div></section>
         <section id="achievements" class="section"><div class="eyebrow">Activity</div><h2>Milestones & involvement.</h2><div class="achievement-grid"><div class="glass-panel glass-hover achievement"><div class="label">Recognition</div><h3>Dean's List</h3><p>Top academic standing, semester two.</p></div><div class="glass-panel glass-hover achievement"><div class="label">Competition</div><h3>Hackathon Finalist</h3><p>Built a working prototype in 48 hours.</p></div><div class="glass-panel glass-hover achievement"><div class="label">Community</div><h3>Web Dev Club</h3><p>Peer learning, demos, and mentoring.</p></div></div></section>
-        <section id="contact" class="section"><div class="glass-panel contact"><div class="contact-copy"><div class="eyebrow">Contact</div><h2>Let's build something quiet and precise.</h2><p>Open to internships, collaborations, and good conversations about systems and design.</p><div class="contact-links"><a href="mailto:shobith.mc@student.svyasa.edu">✉ &nbsp;shobith.mc@student.svyasa.edu</a><a href="https://github.com/" target="_blank" rel="noreferrer">↗ &nbsp;GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">↗ &nbsp;LinkedIn</a></div></div><form id="contact-form"><div><label for="name">Name</label><input id="name" name="name" required placeholder="Your name" /></div><div><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com" /></div><div><label for="message">Message</label><textarea id="message" name="message" required placeholder="Tell me a little about your idea..." rows="4"></textarea></div><button class="button" type="submit">Send message <span aria-hidden="true">↗</span></button><p class="form-note" id="form-note" hidden>Thanks — I'll get back to you soon.</p></form></div></section>
+        <section id="contact" class="section"><div class="glass-panel contact"><div class="contact-copy"><div class="eyebrow">Contact</div><h2>Let's build something quiet and precise.</h2><p>Open to internships, collaborations, and good conversations about systems and design.</p><div class="contact-links"><a href="mailto:shobith.mc@student.svyasa.edu">✉ &nbsp;shobith.mc@student.svyasa.edu</a><a href="https://github.com/shobithmc5-coder" target="_blank" rel="noreferrer">↗ &nbsp;GitHub</a><a href="https://www.linkedin.com/in/shobith-mc-1b183a429" target="_blank" rel="noreferrer">↗ &nbsp;LinkedIn</a><a href="https://www.instagram.com/shobith_m_c?gwpx=M2tiamh2NWd5d3Jy" target="_blank" rel="noreferrer">↗ &nbsp;Instagram</a></div></div><form id="contact-form"><div><label for="name">Name</label><input id="name" name="name" required placeholder="Your name" /></div><div><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com" /></div><div><label for="message">Message</label><textarea id="message" name="message" required placeholder="Tell me a little about your idea..." rows="4"></textarea></div><button class="button" type="submit">Send message <span aria-hidden="true">↗</span></button><p class="form-note" id="form-note" hidden>Thanks — I'll get back to you soon.</p></form></div></section>
       </main>
       <footer class="wrap"><span>Shobith MC — B.Tech CSE, NIAT S-VYASA</span><span>© 2026 · Built with intent</span></footer>
     </div>
-    <script src="script.js?v=af1e665"></script>
+    <script src="script.js?v=blue-led"></script>
   </body>
 </html>

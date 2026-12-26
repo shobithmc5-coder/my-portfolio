@@ -1,14 +1,5 @@
 ﻿const $ = selector => document.querySelector(selector);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const wave = $('svg');
-for (let i=0;i<44;i++) {
-  const line = document.createElementNS(wave.namespaceURI,'path');
-  line.setAttribute('d', 'M-20 '+(620+i*4)+' C520 '+(940-i*7)+' 850 '+(350+i*13)+' 1470 '+(120+i*8));
-  line.setAttribute('stroke','#76aeff');
-  line.setAttribute('stroke-width','.7');
-  line.setAttribute('fill','none');
-  wave.append(line);
-}
 if (!reduced) {
   const reveal = new IntersectionObserver(entries => {
     for (const entry of entries) if (entry.isIntersecting) {
@@ -16,7 +7,7 @@ if (!reduced) {
       reveal.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('h2,.arch,.stage').forEach(el=>reveal.observe(el));
+  document.querySelectorAll('h2,.arch').forEach(el=>reveal.observe(el));
 }
 const projects = [
   ['Pulseboard','A JavaScript dashboard that turns raw CSV files into interactive charts.'],
@@ -29,7 +20,7 @@ function show(index) {
   current = (index + cards.length) % cards.length;
   cards.forEach((card,i)=>{
     const side = (i-current+4)%3-1;
-    card.style.transform = 'translateX('+side*97+'%) rotateY('+side*-25+'deg) scale('+(side ? .83 : 1)+')';
+    card.style.transform = 'translateX('+side*92+'%) rotateY('+side*-32+'deg) scale('+(side ? .83 : 1)+')';
     card.setAttribute('aria-pressed',String(!side));
   });
   $('#count').textContent = '0'+(current+1)+' / 03';
@@ -118,3 +109,29 @@ const drop=new IntersectionObserver(entries=>{
   if(entries[0].isIntersecting){layout();drop.disconnect()}
 });
 drop.observe(field);
+const reel = $('.reel');
+const panels = Array.from({length:9},(_,i)=>{
+  const img = cards[i%3].firstElementChild.cloneNode();
+  img.alt='';
+  reel.append(img);
+  return img;
+});
+let reelFrame, offset=0, lastTime;
+function spin(time){
+  const spacing=innerWidth<=760 ? 59 : 31;
+  if(lastTime) offset+=Math.min(50,time-lastTime)*.00036;
+  lastTime=time;
+  panels.forEach((img,i)=>{
+    const slot=((i+4.5-offset%9)%9+9)%9-4.5;
+    const x=slot*spacing;
+    img.style.transform='translate3d('+x+'vw,0,'+(x*x*.003)+'vw) rotateY('+(-x*.42)+'deg)';
+    img.style.visibility=Math.abs(x)>95?'hidden':'visible';
+  });
+  if(!reduced) reelFrame=requestAnimationFrame(spin);
+}
+new IntersectionObserver(([entry])=>{
+  cancelAnimationFrame(reelFrame);
+  lastTime=0;
+  if(entry.isIntersecting) spin(performance.now());
+}).observe(reel);
+$('a[href="#journey"]' ).onclick=()=>$('#journey').open=true;

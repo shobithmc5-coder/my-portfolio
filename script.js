@@ -11,7 +11,7 @@ if (!reduced) {
 }
 const projects = [
   ['MY-FIRST-WEBSITE','My first website introduces AURYZE, a virtual fitting experience. Visitors can explore the 3D studio, adjust a model and preview an outfit from different angles.','https://shobithmc5-coder.github.io/MY-FIRST-WEBSITE/'],
-  ['Shapath',''],
+  ['AURYZE','My virtual fitting project connects a web experience with a mobile wardrobe. The idea is to see how an outfit looks from different angles before choosing what to wear.'],
   ['AURYZE · Mobile App','I’m building a mobile wardrobe and fitting app. The prototype lets you organize garments, put outfits together and view a 3D avatar from the front, side and back.']
 ];
 const cards = [...document.querySelectorAll('.stage button')];

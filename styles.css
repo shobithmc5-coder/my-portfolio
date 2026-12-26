@@ -117,3 +117,4 @@ h3{font-size:clamp(26px,4.3vw,68px);overflow-wrap:anywhere}
 #visit{border-bottom:1px solid;padding-bottom:4px}
 .stage img,.reel img{outline:1px solid #d9ad5b55}
 @media(max-width:760px){.details>div:first-child{width:100%}h3{margin-top:40px}}
+.arch{display:block;align-self:center;cursor:zoom-in}.arch img{display:block;width:100%;height:auto}

@@ -1,27 +1,27 @@
 ﻿*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#060b19;color:#faf8f2;font:16px Onest,Arial,sans-serif}
+body{margin:0;background:#080807;color:#fff8ea;font:16px Onest,Arial,sans-serif}
 a{color:inherit;text-decoration:none;transition:color .25s}
-a:hover,em,span{color:#90bcff}
+a:hover,em,span{color:#e5bd70}
 header,nav,.base,.details{display:flex;align-items:center;justify-content:space-between}
 header,.base{position:absolute;left:6%;width:88%;z-index:3;font-size:14px}
 header{top:0;height:88px;border-bottom:1px solid #ffffff21}
 .logo{font-weight:700;font-size:26px;letter-spacing:-1.6px}
 nav{gap:3vw;justify-content:center}
-.base{bottom:36px;font-size:12px;color:#c5d5f1}
+.base{bottom:36px;font-size:12px;color:#d7cbb6}
 section,footer{position:relative;padding:9vw 7%;overflow:hidden}
 small,.base{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:500}
 small:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 12px 1px 0;background:currentColor}
-.intro small,#projects small,footer small{color:#a7cbff}
+.intro small,#projects small,footer small{color:#ebc579}
 h1,h2,h3{font:400 clamp(54px,6.7vw,128px)/.99 "Instrument Serif","Times New Roman",serif;letter-spacing:-.04em;margin:24px 0}
-p{max-width:430px;line-height:1.65;color:#c5d4eb}
-.pill{display:inline-flex;align-items:center;gap:15px;background:#fbfaf5;color:#091329;border-radius:50px;padding:6px 23px 6px 6px;font-size:14px;margin-top:18px}
-.pill:hover{color:#154cbd}
-b,.controls button{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#0c1c39;color:white;font:21px Arial;transition:.35s}
-.pill:hover b,.controls button:hover{background:#285dcc;transform:rotate(-35deg)}
-#about p,#skills p{color:#243b5c;max-width:560px}
-#about em,#skills em{color:#184eb0}
-#projects{background:radial-gradient(ellipse at center,#1d3457,transparent 68%)}
+p{max-width:430px;line-height:1.65;color:#d7cbb6}
+.pill{display:inline-flex;align-items:center;gap:15px;background:#f0cc85;color:#170f04;border-radius:50px;padding:6px 23px 6px 6px;font-size:14px;margin-top:18px}
+.pill:hover{color:#825217}
+b,.controls button{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#19130a;color:white;font:21px Arial;transition:.35s}
+.pill:hover b,.controls button:hover{background:#936b2a;transform:rotate(-35deg)}
+#about p,#skills p{color:#ded2bb;max-width:560px}
+#about em,#skills em{color:#ebbf71}
+#projects{background:radial-gradient(ellipse at center,#493518,transparent 68%)}
 .stage{position:relative;height:clamp(210px,32vw,570px);margin:5vw 0 7vw;perspective:1200px;touch-action:pan-y}
 button{cursor:pointer;border:0;padding:0;background:none;font:inherit}
 .stage button{position:absolute;inset:0 20%;transition:transform .75s cubic-bezier(.2,.75,.25,1),opacity .6s;opacity:.52}
@@ -31,11 +31,11 @@ button{cursor:pointer;border:0;padding:0;background:none;font:inherit}
 h3{font-size:48px;margin:12px 0}
 .controls{display:flex;gap:8px}
 .controls button{border:1px solid #fff5}
-#skills{background:#f7f5ef;padding-bottom:0}
+#skills{background:#171510;padding-bottom:0}
 .field{position:relative;height:clamp(300px,32vw,550px);margin:0 -7vw}
-.field button{position:absolute;width:clamp(85px,12vw,175px);aspect-ratio:1;border-radius:50%;background:#a8cdff;color:#081731;touch-action:none;user-select:none;box-shadow:inset -5px -9px 18px #14306524,0 10px 22px #06163817;font-size:clamp(13px,1.5vw,22px)}
-.field button:nth-child(even){background:#101f3c;color:white}
-footer{text-align:center;padding:150px 4% 120px;background:radial-gradient(ellipse at bottom,#123971,transparent 72%)}
+.field button{position:absolute;width:clamp(85px,12vw,175px);aspect-ratio:1;border-radius:50%;background:#e5bf76;color:#170f04;touch-action:none;user-select:none;box-shadow:inset -5px -9px 18px #5a390d24,0 10px 22px #51330817;font-size:clamp(13px,1.5vw,22px)}
+.field button:nth-child(even){background:#26221b;color:white}
+footer{text-align:center;padding:150px 4% 120px;background:radial-gradient(ellipse at bottom,#553710,transparent 72%)}
 footer nav{margin:45px auto;font-size:14px}
 @keyframes rise{from{opacity:0;transform:translateY(50px)}}
 @media(max-width:760px){
@@ -48,7 +48,7 @@ section{padding-block:78px}#about{display:block}.arch{width:48%;padding-top:7%;m
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 summary{cursor:pointer;font-weight:600;margin-top:24px}h1 em{margin-left:.05em}
 header{border:none;left:4%;width:92%}
-.hero{height:100svh;min-height:620px;background:radial-gradient(ellipse at 20% 110%,#304977,transparent 53%),linear-gradient(140deg,#121e39,#050b1d);isolation:isolate}
+.hero{height:100svh;min-height:620px;background:radial-gradient(ellipse at 20% 110%,#503a1e,transparent 53%),linear-gradient(140deg,#13110d,#050505);isolation:isolate}
 .reel{position:absolute;inset:17% 0 auto;height:min(30vh,17vw);perspective:85vw;transform-style:preserve-3d;animation:rise 1s both}
 .reel img{width:28vw;height:100%;position:absolute;left:36%;object-fit:cover;border-radius:9px;box-shadow:0 15px 35px #0005;will-change:transform}
 .portrait{position:absolute;left:50%;top:18%;width:min(53vw,86svh);translate:-50% 0;animation:enter 1.15s cubic-bezier(.2,.8,.2,1) both;pointer-events:none}
@@ -58,19 +58,19 @@ header{border:none;left:4%;width:92%}
 h1{font-size:min(4.3vw,8vh);margin:14px 0;letter-spacing:-.025em}
 aside{right:4%;width:19%;font:clamp(16px,1.48vw,26px)/1.18 'Instrument Serif',serif}
 aside em{display:block;font-size:1.6em;margin-top:14px}
-.blue{background:linear-gradient(#096dea,#a7d2ff 47%,#e6f4ff);border-radius:38px 38px 0 0;position:relative;margin-top:-25px}
+.blue{background:linear-gradient(#765021,#241d13 47%,#100f0d);border-radius:38px 38px 0 0;position:relative;margin-top:-25px}
 .statement{text-align:center;padding:15vh 0 10vh}
-.statement em{color:#e6f4ff}
-#about,#skills{color:#0b1936}
+.statement em{color:#100f0d}
+#about,#skills{color:#fff1d4}
 #about{display:grid;grid-template-columns:32% 1fr;gap:10%;align-items:center}
 #about h2{font-size:clamp(40px,4.8vw,88px)}
-.arch{border-radius:100vw 100vw 0 0;background:#1475ea;overflow:hidden;box-shadow:0 30px 50px #21529126}
+.arch{border-radius:100vw 100vw 0 0;background:#a4793a;overflow:hidden;box-shadow:0 30px 50px #966c2a26}
 .arch img{transform:scale(1.23);transform-origin:center 15%;padding-top:10%}
 #projects{padding-block:7vw 10vw}
 .stage{transform-style:preserve-3d}
 .stage img{-webkit-box-reflect:below 5px linear-gradient(transparent 65%,#0006)}
 #skills{border-radius:32px 32px 0 0}
-footer{background:radial-gradient(ellipse at bottom,#1a407a,#060b19 75%)}
+footer{background:radial-gradient(ellipse at bottom,#513610,#080807 75%)}
 @supports(animation-timeline:view()){
 @media(prefers-reduced-motion:no-preference){
 .stage,.blue,footer{animation:approach linear both;animation-timeline:view();animation-range:entry 0% cover 42%}
@@ -80,7 +80,7 @@ footer{background:radial-gradient(ellipse at bottom,#1a407a,#060b19 75%)}
 }}
 @media(max-aspect-ratio:1/1){
 .portrait{width:80vw;top:auto;bottom:0}
-.hero:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#060c20ed)}
+.hero:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#080706ed)}
 aside{display:none}
 h1{font-size:7vw}
 }
@@ -105,7 +105,15 @@ h1{font-size:11vw;margin:12px 0}
 h1{font-size:min(4vw,8vh)}
 }
 @media(max-width:760px){
-.hero:after{background:linear-gradient(transparent,#060c20 85%)}
+.hero:after{background:linear-gradient(transparent,#080706 85%)}
 .portrait{width:min(123vw,84svh)}
 }
 @media(max-height:620px) and (min-width:761px){.portrait{width:510px}}
+.statement em,#visit{color:#f0cb84}
+.arch img{padding:0;transform:none}
+.arch{border:1px solid #c39d59}
+.hero{background:radial-gradient(ellipse at 48% 100%,#594121,transparent 62%),#080706}
+h3{font-size:clamp(26px,4.3vw,68px);overflow-wrap:anywhere}
+#visit{border-bottom:1px solid;padding-bottom:4px}
+.stage img,.reel img{outline:1px solid #d9ad5b55}
+@media(max-width:760px){.details>div:first-child{width:100%}h3{margin-top:40px}}

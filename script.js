@@ -10,9 +10,9 @@ if (!reduced) {
   document.querySelectorAll('h2,.arch').forEach(el=>reveal.observe(el));
 }
 const projects = [
-  ['Pulseboard','A JavaScript dashboard that turns raw CSV files into interactive charts.'],
-  ['Scripta','A Python command-line tool that sorts and renames files by metadata. A dry run previews each change.'],
-  ['Lumen Grid','A responsive CSS grid system with customizable themes and visible keyboard focus.']
+  ['MY-FIRST-WEBSITE','My first website introduces AURYZE, a virtual fitting experience. Visitors can explore the 3D studio, adjust a model and preview an outfit from different angles.','https://shobithmc5-coder.github.io/MY-FIRST-WEBSITE/'],
+  ['Shapath',''],
+  ['AURYZE · Mobile App','I’m building a mobile wardrobe and fitting app. The prototype lets you organize garments, put outfits together and view a 3D avatar from the front, side and back.']
 ];
 const cards = [...document.querySelectorAll('.stage button')];
 let current = 0;
@@ -24,6 +24,10 @@ function show(index) {
     card.setAttribute('aria-pressed',String(!side));
   });
   $('#count').textContent = '0'+(current+1)+' / 03';
+  const link = $('#visit');
+  link.hidden = !projects[current][2];
+  if (!link.hidden) link.href = projects[current][2];
+  else link.removeAttribute('href');
   $('h3').textContent = projects[current][0];
   $('#summary').textContent = projects[current][1];
 }
